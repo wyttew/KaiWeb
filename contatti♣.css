@@ -1,0 +1,406 @@
+ .u-section-1 {
+   background-image: linear-gradient(0deg, rgba(76, 115, 151, 0.4), rgba(76, 115, 151, 0.4)), url("images/235969_after1.png");
+   background-position: 50% 50%;
+ }
+
+ .u-section-1 .u-sheet-1 {
+   min-height: 690px;
+ }
+
+ .u-section-1 .u-text-1 {
+   font-size: 3.75rem;
+   font-weight: 700;
+   margin: 126px auto 0;
+ }
+
+ .u-section-1 .u-text-2 {
+   font-weight: 700;
+   margin: 47px 34px 60px;
+ }
+
+ @media (max-width: 1199px) {
+   .u-section-1 .u-sheet-1 {
+     min-height: 569px;
+   }
+
+   .u-section-1 .u-text-1 {
+     font-size: 6rem;
+   }
+
+   .u-section-1 .u-text-2 {
+     margin-left: 0;
+     margin-right: 0;
+     width: 795px;
+   }
+ }
+
+ @media (max-width: 991px) {
+   .u-section-1 .u-sheet-1 {
+     min-height: 436px;
+   }
+
+   .u-section-1 .u-text-2 {
+     width: 720px;
+   }
+ }
+
+ @media (max-width: 767px) {
+   .u-section-1 .u-sheet-1 {
+     min-height: 327px;
+   }
+
+   .u-section-1 .u-text-2 {
+     width: 540px;
+   }
+ }
+
+ @media (max-width: 575px) {
+   .u-section-1 .u-sheet-1 {
+     min-height: 206px;
+   }
+
+   .u-section-1 .u-text-1 {
+     font-size: 3.75rem;
+   }
+
+   .u-section-1 .u-text-2 {
+     width: 340px;
+   }
+ }
+
+ .u-section-2 .u-sheet-1 {
+   min-height: 75px;
+ }
+
+ .u-section-2 .u-text-1 {
+   margin: 31px auto 8px;
+ }
+
+ .u-section-3 .u-sheet-1 {
+   min-height: 371px;
+ }
+
+ .u-section-3 .u-list-1 {
+   margin-top: 37px;
+   margin-bottom: 37px;
+ }
+
+ .u-section-3 .u-repeater-1 {
+   grid-template-columns: calc(25% - 15.75px) calc(25% - 15.75px) calc(25% - 15.75px) calc(25% - 15.75px);
+   min-height: 297px;
+   grid-gap: 21px 21px;
+ }
+
+ .u-section-3 .u-list-item-1 {
+   background-image: none;
+ }
+
+ .u-section-3 .u-container-layout-1 {
+   padding: 0;
+ }
+
+ .u-section-3 .u-icon-1 {
+   height: 64px;
+   width: 64px;
+   margin: 31px auto 0;
+ }
+
+ .u-section-3 .u-text-1 {
+   text-transform: uppercase;
+   font-weight: 900;
+   margin: 20px 30px 0;
+ }
+
+ .u-section-3 .u-text-2 {
+   font-weight: 700;
+   margin: 20px 0 0;
+ }
+
+ .u-section-3 .u-btn-1 {
+   background-image: none;
+   font-size: 0.95rem;
+   font-weight: 700;
+   padding: 0;
+ }
+
+ .u-section-3 .u-list-item-2 {
+   background-image: none;
+ }
+
+ .u-section-3 .u-container-layout-2 {
+   padding: 0;
+ }
+
+ .u-section-3 .u-icon-2 {
+   height: 64px;
+   width: 64px;
+   margin: 31px auto 0;
+ }
+
+ .u-section-3 .u-text-3 {
+   text-transform: uppercase;
+   font-weight: 900;
+   margin: 20px 30px 0;
+ }
+
+ .u-section-3 .u-text-4 {
+   font-weight: 700;
+   margin: 20px 0 0;
+ }
+
+ .u-section-3 .u-btn-2 {
+   background-image: none;
+   font-size: 1rem;
+   padding: 0;
+ }
+
+ .u-section-3 .u-list-item-3 {
+   background-image: none;
+ }
+
+ .u-section-3 .u-container-layout-3 {
+   padding: 0;
+ }
+
+ .u-section-3 .u-icon-3 {
+   height: 64px;
+   width: 64px;
+   margin: 31px auto 0;
+ }
+
+ .u-section-3 .u-text-5 {
+   text-transform: uppercase;
+   font-weight: 900;
+   margin: 20px 30px 0;
+ }
+
+ .u-section-3 .u-text-6 {
+   font-weight: 700;
+   margin: 20px 0 0;
+ }
+
+ .u-section-3 .u-btn-3 {
+   background-image: none;
+   font-size: 1rem;
+   font-weight: 700;
+   padding: 0;
+ }
+
+ .u-section-3 .u-list-item-4 {
+   background-image: none;
+ }
+
+ .u-section-3 .u-container-layout-4 {
+   padding: 0;
+ }
+
+ .u-section-3 .u-icon-4 {
+   height: 64px;
+   width: 64px;
+   margin: 31px auto 0;
+ }
+
+ .u-section-3 .u-text-7 {
+   text-transform: uppercase;
+   font-weight: 900;
+   margin: 20px 30px 0;
+ }
+
+ .u-section-3 .u-text-8 {
+   margin: 20px 0 0;
+ }
+
+ .u-section-3 .u-btn-4 {
+   font-size: 1rem;
+   font-weight: 700;
+   padding: 0;
+ }
+
+ @media (max-width: 1199px) {
+   .u-section-3 .u-repeater-1 {
+     grid-template-columns: repeat(4, calc(25% - 15.75px));
+     min-height: 242px;
+   }
+
+   .u-section-3 .u-text-1 {
+     margin-left: 0;
+     margin-right: 0;
+   }
+
+   .u-section-3 .u-text-3 {
+     margin-left: 0;
+     margin-right: 0;
+   }
+
+   .u-section-3 .u-text-5 {
+     margin-left: 0;
+     margin-right: 0;
+   }
+
+   .u-section-3 .u-text-7 {
+     margin-left: 0;
+     margin-right: 0;
+   }
+ }
+
+ @media (max-width: 991px) {
+   .u-section-3 .u-repeater-1 {
+     grid-template-columns: repeat(2, calc(50% - 10.5px));
+     min-height: 793px;
+   }
+ }
+
+ @media (max-width: 767px) {
+   .u-section-3 .u-repeater-1 {
+     grid-template-columns: 100%;
+   }
+ }
+
+ .u-section-4 {
+   background-image: none;
+   min-height: 601px;
+ }
+
+ .u-section-4 .u-layout-wrap-1 {
+   width: 1140px;
+   margin: 0 auto;
+ }
+
+ .u-section-4 .u-image-1 {
+   min-height: 601px;
+   background-image: url("images/desktop-wallpaper-cinnamoroll-sanrio-cinnamoroll-hello-kitty-thumbnail.jpg");
+   background-position: 50% 50%;
+ }
+
+ .u-section-4 .u-container-layout-1 {
+   padding: 0;
+ }
+
+ .u-section-4 .u-text-1 {
+   font-size: 3rem;
+   margin: 30px auto 0 95px;
+ }
+
+ .u-section-4 .u-layout-cell-2 {
+   min-height: 601px;
+ }
+
+ .u-section-4 .u-container-layout-2 {
+   padding: 30px;
+ }
+
+ .u-section-4 .u-text-2 {
+   font-weight: 700;
+   font-size: 3rem;
+   margin: 0 auto 0 0;
+ }
+
+ .u-section-4 .u-form-1 {
+   height: 336px;
+   width: 510px;
+   margin: 47px 0 0;
+ }
+
+ .u-section-4 .u-label-1 {
+   font-weight: 700;
+ }
+
+ .u-section-4 .u-label-2 {
+   font-weight: 700;
+ }
+
+ .u-section-4 .u-label-3 {
+   font-weight: 700;
+ }
+
+ .u-section-4 .u-btn-1 {
+   background-image: none;
+   border-style: none;
+   text-transform: uppercase;
+   width: 100%;
+ }
+
+ @media (max-width: 1199px) {
+   .u-section-4 {
+     min-height: 496px;
+   }
+
+   .u-section-4 .u-layout-wrap-1 {
+     width: 940px;
+   }
+
+   .u-section-4 .u-image-1 {
+     min-height: 493px;
+   }
+
+   .u-section-4 .u-layout-cell-2 {
+     min-height: 496px;
+   }
+
+   .u-section-4 .u-form-1 {
+     width: 410px;
+   }
+ }
+
+ @media (max-width: 991px) {
+   .u-section-4 {
+     min-height: 100px;
+   }
+
+   .u-section-4 .u-layout-wrap-1 {
+     width: 720px;
+   }
+
+   .u-section-4 .u-image-1 {
+     min-height: 378px;
+   }
+
+   .u-section-4 .u-layout-cell-2 {
+     min-height: 100px;
+   }
+
+   .u-section-4 .u-form-1 {
+     width: 300px;
+   }
+ }
+
+ @media (max-width: 767px) {
+   .u-section-4 .u-layout-wrap-1 {
+     width: 540px;
+   }
+
+   .u-section-4 .u-image-1 {
+     min-height: 567px;
+   }
+
+   .u-section-4 .u-text-1 {
+     font-size: 1.875rem;
+   }
+ }
+
+ @media (max-width: 575px) {
+   .u-section-4 .u-layout-wrap-1 {
+     width: 340px;
+   }
+
+   .u-section-4 .u-image-1 {
+     min-height: 357px;
+   }
+
+   .u-section-4 .u-text-1 {
+     font-size: 1.5rem;
+   }
+
+   .u-section-4 .u-container-layout-2 {
+     padding-left: 20px;
+     padding-right: 20px;
+   }
+
+   .u-section-4 .u-text-2 {
+     font-size: 2.75rem;
+   }
+ }
+
+ .u-section-5 .u-sheet-1 {
+   min-height: 400px;
+ }
